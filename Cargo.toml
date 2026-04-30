@@ -1,0 +1,14 @@
+[package]
+name = "chip-8"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+pixels = "0.17.0"
+rand = "0.10.1"
+winit = "0.30.13"
+
+[features]
+shift_set = []
+mem_increment = []
+clip_sprites = []
